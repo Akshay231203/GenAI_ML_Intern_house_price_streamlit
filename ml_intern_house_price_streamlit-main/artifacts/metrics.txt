@@ -1,0 +1,16 @@
+HOUSE PRICE PREDICTION - METRICS
+============================================================
+
+Baseline (LinearRegression)
+  MAE: 149378.2708
+  RMSE: 191545.5494
+  R2: 0.9666
+
+Model (RandomForestRegressor)
+  MAE: 159131.5012
+  RMSE: 200000.3218
+  R2: 0.9636
+
+Notes:
+- Lower MAE/RMSE is better. Higher R2 is better.
+- Dataset is synthetic; numbers are for demo purposes.

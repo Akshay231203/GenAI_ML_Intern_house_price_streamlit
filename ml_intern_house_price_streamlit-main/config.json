@@ -1,0 +1,9 @@
+{
+    "dataset_path": "data/house_prices.csv",
+    "target_column": "price",
+    "random_state": 42,
+    "test_size": 0.2,
+    "artifacts_dir": "artifacts",
+    "model_type": "RandomForestRegressor",
+    "baseline_model_type": "LinearRegression"
+}

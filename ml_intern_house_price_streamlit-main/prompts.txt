@@ -1,0 +1,37 @@
+================================================================
+ML INTERN — DEMO PROMPTS (HOUSE PRICE STREAMLIT)
+================================================================
+
+PROMPT 1 — Build project from scratch (if starting empty)
+--------------------------------------------------------
+Create a small house price prediction project in this folder:
+- Generate a realistic synthetic dataset (size ~2000 rows)
+- Train a regression model and save artifacts
+- Build a Streamlit UI (sliders/dropdowns) to predict price
+- Save metrics to artifacts/metrics.txt
+- Make it fully runnable with requirements.txt and README.md
+
+PROMPT 2 — Run end-to-end
+------------------------
+Run the full pipeline end-to-end:
+1) python data_loader.py
+2) python train.py
+3) streamlit run app.py
+If anything fails, fix it and rerun.
+
+PROMPT 3 — Improve the model
+----------------------------
+Improve the model quality:
+- Add a stronger model (XGBoost if available, else GradientBoostingRegressor)
+- Add feature importance output
+- Update metrics.txt with before/after comparison
+Keep random_state=42.
+
+PROMPT 4 — Improve the UI
+-------------------------
+Enhance the Streamlit app:
+- Add input validation and helpful tooltips
+- Display model metrics in the UI
+- Add a small explanation of feature importance
+
+================================================================
